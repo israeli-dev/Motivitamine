@@ -104,7 +104,7 @@ export default function App() {
     currentRequest.current = controller;
     setGenerationError('');
     setIsLoading(true);
-    const timeout = window.setTimeout(() => controller.abort(), 25_000);
+    const timeout = window.setTimeout(() => controller.abort(), 35_000);
     try {
       const previousQuote = currentQuote.source === 'gemini'
         && inputs.occupation === currentQuote.occupation && inputs.hobbies === currentQuote.hobbies
