@@ -15,7 +15,7 @@ interface AppOptions {
 class GenerationTimeout extends Error {}
 
 export function createApp({
-  generate, timeoutMs = 20_000, perIpLimit = 12, maxInFlight = 4, globalPerMinute = 60, trustProxyHops = 0,
+  generate, timeoutMs = 30_000, perIpLimit = 12, maxInFlight = 4, globalPerMinute = 60, trustProxyHops = 0,
 }: AppOptions = {}) {
   const app = express();
   app.disable('x-powered-by');
